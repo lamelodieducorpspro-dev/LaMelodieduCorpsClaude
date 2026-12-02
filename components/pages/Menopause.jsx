@@ -21,7 +21,7 @@ export default function Menopause() {
       overline="Santé hormonale féminine · Ménopause & Périménopause"
       h1="Ménopause : retrouver énergie, confort et sérénité naturellement"
       heroImg={IMG.menopause}
-      heroAlt="Femme épanouie à la ménopause, rayonnante de vitalité et de confiance — accompagnement nutrition holistique à Bouillante, Guadeloupe"
+      heroAlt="Femme épanouie à la ménopause, rayonnante de vitalité et de confiance — accompagnement nutrition holistique à Saint-Claude, Guadeloupe"
       intro="La ménopause est une transition naturelle, pas une maladie. Pourtant, bouffées de chaleur, prise de poids, troubles du sommeil, fatigue… ces symptômes peuvent vraiment impacter la qualité de vie. Mon accompagnement t'aide à traverser cette période avec plus d'outils concrets, de douceur et d'écoute."
       symptomsTitle="Ce que tu vis peut-être en ce moment"
       symptomsLead="Périménopause et ménopause se manifestent différemment d'une femme à l'autre. Ces symptômes sont réels et méritent une attention adaptée — pas des injonctions à «bien vieillir»."

@@ -23,11 +23,11 @@ export const metadata = {
   metadataBase: new URL(SITE_BASE_URL),
   title: {
     default:
-      "La Mélodie du Corps · Nutrition Holistique & Santé Féminine à Bouillante, Guadeloupe",
+      "La Mélodie du Corps · Nutrition Holistique & Santé Féminine à Saint-Claude, Guadeloupe",
     template: "%s · La Mélodie du Corps",
   },
   description:
-    "Apolline accompagne les femmes en nutrition holistique et santé féminine à Bouillante et à distance. SMOP, endométriose, ménopause, fatigue. Appel découverte gratuit.",
+    "Apolline accompagne les femmes en nutrition holistique et santé féminine à Saint-Claude et à distance. SMOP, endométriose, ménopause, fatigue. Appel découverte gratuit.",
   applicationName: "La Mélodie du Corps",
   authors: [{ name: "Apolline Maysounabe", url: SITE_BASE_URL }],
   creator: "Apolline Maysounabe",

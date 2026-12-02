@@ -1,7 +1,7 @@
 # Product Context — La Mélodie du Corps
 
 ## Overview
-Site vitrine pour **Apolline Maysounabe**, praticienne en nutrition holistique à Bouillante, Guadeloupe. Spécialisée dans la santé hormonale féminine : SOPK, endométriose, ménopause, fatigue chronique. L'objectif est de convertir les visiteuses en prises de rendez-vous (appel découverte gratuit), et de capturer des leads via un guide PDF offert.
+Site vitrine pour **Apolline Maysounabe**, praticienne en nutrition holistique à Saint-Claude, Guadeloupe. Spécialisée dans la santé hormonale féminine : SOPK, endométriose, ménopause, fatigue chronique. L'objectif est de convertir les visiteuses en prises de rendez-vous (appel découverte gratuit), et de capturer des leads via un guide PDF offert.
 
 ## Users
 - **Femmes**, 20-60 ans

@@ -5,7 +5,7 @@ import { buildMetadata, personJsonLd, buildBreadcrumb } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "Apolline Maysounabe — praticienne",
   description:
-    "Apolline Maysounabe, praticienne en nutrition holistique et santé féminine à Bouillante, Guadeloupe. Certifiée, passionnée par la santé féminine naturelle. Découvre son parcours.",
+    "Apolline Maysounabe, praticienne en nutrition holistique et santé féminine à Saint-Claude, Guadeloupe. Certifiée, passionnée par la santé féminine naturelle. Découvre son parcours.",
   path: "/a-propos",
   type: "profile",
   keywords: [
@@ -14,7 +14,7 @@ export const metadata = buildMetadata({
     "professeure de yoga",
     "Kundalini Yoga",
     "Yin Yoga",
-    "Bouillante",
+    "Saint-Claude Guadeloupe",
     "Guadeloupe",
     "santé hormonale féminine",
   ],

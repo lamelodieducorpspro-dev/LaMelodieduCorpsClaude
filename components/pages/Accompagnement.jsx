@@ -30,14 +30,14 @@ export default function Accompagnement() {
           <div className="lg:col-span-7 order-2 lg:order-1">
             <p className="overline mb-5">Mon accompagnement</p>
             <h1 className="font-serif text-4xl md:text-6xl text-forest leading-[1.1] tracking-tight mb-6">
-              Accompagnement en <em className="text-terracotta">Nutrition</em> et <em className="text-terracotta">Santé hormonale féminine</em> à Bouillante
+              Accompagnement en <em className="text-terracotta">Nutrition</em> et <em className="text-terracotta">Santé hormonale féminine</em> à Saint-Claude
             </h1>
             <p className="text-lg text-[#4A5D54] leading-relaxed mb-6">
               Un suivi global, personnalisé et progressif — spécialisé en santé hormonale féminine.
               SMOP · Endométriose · SPM · Ménopause · Fatigue chronique · Digestion.
             </p>
             <div className="flex flex-wrap gap-6 mb-8 text-sm text-[#4A5D54]">
-              <span className="inline-flex items-center gap-2"><MapPin className="w-4 h-4 text-sage" /> Bouillante</span>
+              <span className="inline-flex items-center gap-2"><MapPin className="w-4 h-4 text-sage" /> Saint-Claude</span>
               <span className="inline-flex items-center gap-2"><Laptop className="w-4 h-4 text-sage" /> Visio France</span>
             </div>
             <Link href="/tarifs" data-testid="accomp-hero-cta" className="btn-primary">
@@ -127,7 +127,7 @@ export default function Accompagnement() {
             L'accompagnement se construit sur une base de <strong className="text-forest font-medium">5 séances</strong> —
             2 séances bilan puis 3 séances de suivi, soit 460€ au total. Si ta situation le demande,
             on peut ajouter des séances de suivi à ton rythme (1h30 · 80€).
-            Séances en cabinet à Bouillante ou en visio partout en France.
+            Séances en cabinet à Saint-Claude ou en visio partout en France.
           </p>
         </div>
       </section>

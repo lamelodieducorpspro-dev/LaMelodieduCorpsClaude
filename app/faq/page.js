@@ -14,7 +14,7 @@ export const metadata = buildMetadata({
     "FAQ endométriose alimentation",
     "FAQ ménopause nutrition",
     "santé féminine questions",
-    "Bouillante",
+    "Saint-Claude Guadeloupe",
     "yoga questions",
   ],
 });

@@ -49,7 +49,7 @@ export default function ConditionPage({
             </div>
             <div className="flex flex-wrap gap-5 text-sm text-[#4A5D54]">
               <span className="inline-flex items-center gap-2">
-                <MapPin className="w-4 h-4 text-sage" /> Cabinet à Bouillante
+                <MapPin className="w-4 h-4 text-sage" /> Cabinet à Saint-Claude
               </span>
               <span className="inline-flex items-center gap-2">
                 <Laptop className="w-4 h-4 text-sage" /> Visio France entière
@@ -233,7 +233,7 @@ export default function ConditionPage({
           </div>
           <div className="mt-8 flex flex-wrap gap-6 text-sm text-[#4A5D54]">
             <span className="inline-flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-sage" /> Cabinet à Bouillante
+              <MapPin className="w-4 h-4 text-sage" /> Cabinet à Saint-Claude
             </span>
             <span className="inline-flex items-center gap-2">
               <Laptop className="w-4 h-4 text-sage" /> Visio France entière
@@ -295,7 +295,7 @@ export default function ConditionPage({
             {[
               "Appel gratuit · 15 min",
               "Sans engagement",
-              "Cabinet à Bouillante · Visio",
+              "Cabinet à Saint-Claude · Visio",
               `${GOOGLE_REVIEW_COUNT} avis 5 étoiles`,
             ].map((tag) => (
               <span

@@ -64,7 +64,7 @@ export default function Home() {
             <div className="lg:hidden relative mb-8 mx-auto max-w-sm">
               <Image
                 src={IMG.life2}
-                alt="Apolline Maysounabe, praticienne en nutrition holistique à Bouillante, Guadeloupe, souriante devant la mer des Caraïbes"
+                alt="Apolline Maysounabe, praticienne en nutrition holistique à Saint-Claude, Guadeloupe — portrait souriant devant la mer des Caraïbes"
                 width={400}
                 height={500}
                 priority
@@ -88,7 +88,7 @@ export default function Home() {
               énergie et sérénité — par l'alimentation et l'hygiène de vie.
             </p>
             <div className="flex flex-wrap gap-6 mb-10 text-sm text-[#4A5D54]">
-              <span className="inline-flex items-center gap-2"><MapPin className="w-4 h-4 text-sage" /> Cabinet à Bouillante</span>
+              <span className="inline-flex items-center gap-2"><MapPin className="w-4 h-4 text-sage" /> Cabinet à Saint-Claude</span>
               <span className="inline-flex items-center gap-2"><Laptop className="w-4 h-4 text-sage" /> Visio France entière</span>
             </div>
             <div className="flex flex-wrap gap-4">
@@ -105,7 +105,7 @@ export default function Home() {
             <div className="relative">
               <Image
                 src={IMG.life2}
-                alt="Apolline Maysounabe, praticienne en nutrition holistique à Bouillante, Guadeloupe"
+                alt="Apolline Maysounabe, praticienne en nutrition holistique à Saint-Claude, Guadeloupe"
                 width={560}
                 height={700}
                 priority
@@ -169,7 +169,7 @@ export default function Home() {
                 <div className="aspect-[4/3] overflow-hidden relative">
                   <Image
                     src={sp.img}
-                    alt={`${sp.title} en Guadeloupe — accompagnement nutrition holistique par Apolline Maysounabe à Bouillante`}
+                    alt={`${sp.title} en Guadeloupe — accompagnement nutrition holistique par Apolline Maysounabe à Saint-Claude`}
                     fill
                     quality={85}
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 380px"

@@ -5,14 +5,14 @@ import { buildMetadata, buildFAQJsonLd, buildBreadcrumb } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "Endométriose & nutrition naturelle",
   description:
-    "Nutrition anti-inflammatoire pour l'endométriose : douleurs, fatigue, digestion. Accompagnement naturel à Bouillante, Guadeloupe et à distance.",
+    "Nutrition anti-inflammatoire pour l'endométriose : douleurs, fatigue, digestion. Accompagnement naturel à Saint-Claude, Guadeloupe et à distance.",
   path: "/endometriose-alimentation-guadeloupe",
   keywords: [
     "endométriose",
     "alimentation anti-inflammatoire",
     "endométriose naturellement",
     "Guadeloupe",
-    "Bouillante",
+    "Saint-Claude Guadeloupe",
     "douleur chronique",
     "fatigue",
     "troubles digestifs",

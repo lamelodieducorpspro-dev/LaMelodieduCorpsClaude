@@ -20,7 +20,7 @@ export default function Endometriose() {
       overline="Santé hormonale féminine · Endométriose"
       h1="Endométriose et Alimentation : accompagner son corps avec douceur"
       heroImg={IMG.endo}
-      heroAlt="Endométriose et alimentation anti-inflammatoire : accompagnement par Apolline à Bouillante, Guadeloupe"
+      heroAlt="Endométriose et alimentation anti-inflammatoire : accompagnement par Apolline à Saint-Claude, Guadeloupe"
       intro="Douleurs chroniques, fatigue profonde, troubles digestifs, inflammation — vivre avec l'endométriose, c'est composer avec un corps exigeant au quotidien. Mon accompagnement ne remplace pas ton suivi médical. Il vient en complément, pour t'aider à mieux soutenir ton corps et retrouver plus de confort."
       symptomsTitle="Ce que tu vis peut-être"
       symptomsLead="L'endométriose touche environ 1 femme sur 10 en âge de procréer. Ces symptômes peuvent varier enormément — et méritent d'être pris au sérieux, pas banalisés."

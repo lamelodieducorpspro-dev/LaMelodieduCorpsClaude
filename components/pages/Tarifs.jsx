@@ -9,7 +9,7 @@ export default function Tarifs() {
         <div className="max-w-4xl mx-auto px-6 md:px-10 text-center">
           <p className="overline mb-5">Tarifs & réservation · La Mélodie du Corps</p>
           <h1 className="font-serif text-5xl md:text-7xl text-forest leading-[1.1] tracking-tight mb-6">
-            Tarifs & <em className="text-terracotta">réservation</em> — Nutrition & Santé féminine à Bouillante
+            Tarifs & <em className="text-terracotta">réservation</em> — Nutrition & Santé féminine à Saint-Claude
           </h1>
           <p className="text-lg text-[#4A5D54] leading-relaxed">
             Les tarifs en toute transparence, et la réservation de ta séance au même endroit.
@@ -39,7 +39,7 @@ export default function Tarifs() {
               <p className="text-[#4A5D54] leading-relaxed">
                 2 séances bilan (2h · 110€) puis 3 séances de suivi (1h30 · 80€), sur 3 à 4 mois.
                 Si besoin, des séances de suivi supplémentaires peuvent s'ajouter à ton rythme.
-                Cabinet à Bouillante ou visio partout en France.
+                Cabinet à Saint-Claude ou visio partout en France.
               </p>
             </div>
             <div className="md:col-span-4 md:text-right">

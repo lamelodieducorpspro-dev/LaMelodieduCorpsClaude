@@ -5,7 +5,7 @@ import { buildMetadata, buildBreadcrumb } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "Tarifs & réservation — santé féminine Guadeloupe",
   description:
-    "Tarifs et réservation en ligne : appel découverte gratuit · 2 séances bilan de 2h à 110€ · 3 séances de suivi de 1h30 à 80€. Cabinet à Bouillante, Guadeloupe ou visioconférence partout en France.",
+    "Tarifs et réservation en ligne : appel découverte gratuit · 2 séances bilan de 2h à 110€ · 3 séances de suivi de 1h30 à 80€. Cabinet à Saint-Claude, Guadeloupe ou visioconférence partout en France.",
   path: "/tarifs",
   keywords: [
     "tarif nutritionniste Guadeloupe",
@@ -13,7 +13,7 @@ export const metadata = buildMetadata({
     "appel découverte gratuit",
     "prendre rendez-vous santé féminine Guadeloupe",
     "réservation visio nutrition",
-    "bilan nutrition Bouillante",
+    "bilan nutrition Saint-Claude Guadeloupe",
     "mutuelle nutrition",
   ],
 });

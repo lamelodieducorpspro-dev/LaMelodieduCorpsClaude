@@ -5,7 +5,7 @@ import { buildMetadata, buildFAQJsonLd, buildBreadcrumb } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "SMOP (anciennement SOPK) & alimentation hormonale",
   description:
-    "Mieux vivre le SMOP par l'alimentation : cycle irrégulier, fatigue, glycémie, inflammation. Le SMOP — anciennement SOPK — se gère efficacement grâce à la nutrition holistique. Accompagnement naturel à Bouillante, Guadeloupe et en visio.",
+    "Mieux vivre le SMOP par l'alimentation : cycle irrégulier, fatigue, glycémie, inflammation. Le SMOP — anciennement SOPK — se gère efficacement grâce à la nutrition holistique. Accompagnement naturel à Saint-Claude, Guadeloupe et en visio.",
   path: "/sopk-alimentation-guadeloupe",
   keywords: [
     "SMOP",
@@ -14,7 +14,7 @@ export const metadata = buildMetadata({
     "équilibre hormonal",
     "nutrition holistique",
     "Guadeloupe",
-    "Bouillante",
+    "Saint-Claude Guadeloupe",
     "cycle irrégulier",
     "fatigue",
     "fringales",

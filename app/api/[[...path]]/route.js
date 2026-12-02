@@ -126,7 +126,7 @@ function guideEmailHtml(name = "") {
     <p>Si tu as la moindre question, écris-moi directement à <a href="mailto:${NOTIFY_EMAIL}">${NOTIFY_EMAIL}</a>.</p>
     <p style="margin-top:32px;">Belle exploration,<br/><strong>Apolline · La Mélodie du Corps</strong></p>
     <hr style="border:none; border-top:1px solid #E2DCD0; margin:32px 0;" />
-    <p style="font-size:12px; color:#4A5D54;">La Mélodie du Corps · Bouillante, Guadeloupe<br/><a href="${SITE_URL}" style="color:#849974;">${SITE_URL}</a></p>
+    <p style="font-size:12px; color:#4A5D54;">La Mélodie du Corps · Saint-Claude, Guadeloupe<br/><a href="${SITE_URL}" style="color:#849974;">${SITE_URL}</a></p>
   </div>`;
 }
 
@@ -154,7 +154,7 @@ function contactConfirmationHtml(name) {
     <p>Si ta demande est urgente, n'hésite pas à m'écrire directement sur WhatsApp au <a href="https://wa.me/33651166669">+33 6 51 16 66 69</a>.</p>
     <p style="margin-top:32px;">À très bientôt,<br/><strong>Apolline · La Mélodie du Corps</strong></p>
     <hr style="border:none; border-top:1px solid #E2DCD0; margin:32px 0;" />
-    <p style="font-size:12px; color:#4A5D54;">La Mélodie du Corps · Bouillante, Guadeloupe<br/><a href="${SITE_URL}" style="color:#849974;">${SITE_URL}</a></p>
+    <p style="font-size:12px; color:#4A5D54;">La Mélodie du Corps · Saint-Claude, Guadeloupe<br/><a href="${SITE_URL}" style="color:#849974;">${SITE_URL}</a></p>
   </div>`;
 }
 

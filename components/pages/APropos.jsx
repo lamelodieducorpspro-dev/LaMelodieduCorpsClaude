@@ -12,15 +12,15 @@ export default function APropos() {
           <div className="lg:col-span-7 order-2 lg:order-1">
             <p className="overline mb-5">À propos</p>
             <h1 className="font-serif text-4xl md:text-6xl text-forest leading-[1.1] tracking-tight mb-6">
-              <em className="text-terracotta">Apolline Maysounabe</em> — Praticienne en Nutrition et Santé féminine à Bouillante, Guadeloupe
+              <em className="text-terracotta">Apolline Maysounabe</em> — Praticienne en Nutrition et Santé féminine à Saint-Claude, Guadeloupe
             </h1>
             <p className="text-lg text-[#4A5D54] leading-relaxed">
-              Praticienne certifiée en nutrition et santé féminine et professeure de yoga à Bouillante, Guadeloupe.
+              Praticienne certifiée en nutrition et santé féminine et professeure de yoga à Saint-Claude, Guadeloupe.
               Certification Hygie Pro · Kundalini Yoga · Yin Yoga.
             </p>
           </div>
           <div className="lg:col-span-5 order-1 lg:order-2">
-            <Image src={IMG.about} alt="Apolline Maysounabe, praticienne en nutrition holistique à Bouillante Guadeloupe" width={560} height={700} className="w-full rounded-[2rem] object-cover" />
+            <Image src={IMG.about} alt="Apolline Maysounabe, praticienne en nutrition holistique à Saint-Claude Guadeloupe" width={560} height={700} className="w-full rounded-[2rem] object-cover" />
           </div>
         </div>
       </section>
@@ -43,8 +43,8 @@ export default function APropos() {
               à me reconnecter à mon corps, à la nature, à ce qui m'animait réellement.
             </p>
             <p>
-              Aujourd'hui, je travaille à Bouillante, entourée de la mer des Caraïbes, de la forêt tropicale
-              et d'une communauté qui partage ces valeurs d'équilibre et de conscience.
+              Aujourd'hui, je travaille à Saint-Claude, sur les hauteurs de Basse-Terre, entourée de la
+              forêt tropicale et d'une communauté qui partage ces valeurs d'équilibre et de conscience.
             </p>
           </div>
         </div>
@@ -112,8 +112,9 @@ export default function APropos() {
             <h2 className="font-serif text-3xl md:text-4xl text-forest mb-6">La Guadeloupe comme terrain de vie</h2>
             <div className="space-y-4 text-[#4A5D54] leading-relaxed">
               <p>
-                Bouillante, c'est la Côte-sous-le-Vent. La mer turquoise, la Réserve Cousteau à deux pas,
-                la forêt tropicale qui descend jusqu'à la mer.
+                Saint-Claude, c'est les hauteurs de Basse-Terre, au pied de la Soufrière. L'air frais
+                de la montagne, le Parc national de la Guadeloupe et les Chutes du Carbet à deux pas,
+                la forêt tropicale à perte de vue.
               </p>
               <p>
                 Connaître la réalité guadeloupéenne me permet de proposer des recommandations adaptées

@@ -5,7 +5,7 @@ import { buildMetadata, buildFAQJsonLd, buildBreadcrumb, SITE_BASE_URL } from "@
 export const metadata = buildMetadata({
   title: "Ménopause & alimentation naturelle",
   description:
-    "Nutrition pour la ménopause et périménopause. Bouffées de chaleur, prise de poids, fatigue, sommeil — approche naturelle à Bouillante, Guadeloupe et en visio.",
+    "Nutrition pour la ménopause et périménopause. Bouffées de chaleur, prise de poids, fatigue, sommeil — approche naturelle à Saint-Claude, Guadeloupe et en visio.",
   path: "/menopause-alimentation-guadeloupe",
   image: `${SITE_BASE_URL}/images/menopause-femme-epanouie-vitalite-guadeloupe.webp`,
   keywords: [
@@ -15,7 +15,7 @@ export const metadata = buildMetadata({
     "ménopause naturellement",
     "bouffées de chaleur alimentation",
     "Guadeloupe",
-    "Bouillante",
+    "Saint-Claude Guadeloupe",
     "équilibre hormonal",
     "prise de poids",
   ],
